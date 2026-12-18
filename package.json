@@ -50,9 +50,9 @@
     "test": "vscode-test"
   },
   "devDependencies": {
-    "@types/vscode": "^1.146.0",
+    "@types/vscode": "^1.150.0",
     "@types/mocha": "^10.0.10",
-    "@types/node": "26.6.11",
+    "@types/node": "26.6.12",
     "@typescript-eslint/eslint-plugin": "^8.75.0",
     "@typescript-eslint/parser": "^8.75.0",
     "eslint": "^10.16.0",
