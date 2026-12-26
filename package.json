@@ -10,7 +10,7 @@
   ],
   "keywords": ["JSON"],
   "engines": {
-    "vscode": "^1.151.0"
+    "vscode": "^1.151.1"
   },
   "license": "MIT",
   "activationEvents": [
